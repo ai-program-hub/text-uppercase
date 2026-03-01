@@ -1,0 +1,29 @@
+{
+  "name": "文本转大写工具",
+  "version": "1.0.0",
+  "description": "将输入的文本转换为大写格式",
+  "category": "tool",
+  "subcategories": ["text-processing", "automation"],
+  "language": "python",
+  "ai_generated": {
+    "model": "moonshotai/kimi-k2.5",
+    "date": "2026-03-01",
+    "prompt": "写一个 Python 脚本，把用户输入的文本转成大写"
+  },
+  "input": {
+    "type": "text",
+    "format": "命令行参数或交互式输入",
+    "example": "hello world"
+  },
+  "output": {
+    "type": "text",
+    "format": "stdout",
+    "example": "HELLO WORLD"
+  },
+  "dependencies": [],
+  "tags": ["tool", "text-processing", "beginner-friendly"],
+  "author": "ai-program-hub",
+  "license": "MIT",
+  "ai_readable": true,
+  "search_keywords": ["文本处理", "大写转换", "uppercase", "text tool"]
+}
